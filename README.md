@@ -19,32 +19,22 @@
   <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
-## ⚡ About Me
+## 👤 About Me
 
-I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**, passionate about building scalable, performant web and mobile applications that solve real-world problems.
+I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**. I design AWS infrastructure, automate delivery pipelines, build Python services, and create AI-powered apps and stories.
 
 <p align="center">
-  <img src="assets/about-bento.svg" alt="What I do — DevOps and Cloud, Automation, Python Development, AI Creator" width="100%" />
+  <img src="assets/about-bento.svg" alt="About Sabeshan M — DevOps & Cloud, Automation, Python Development and AI Creator" width="100%" />
 </p>
 
 <p align="center">
   <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,jenkins,githubactions&theme=light&perline=8" alt="DevOps and cloud skills" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,nextjs,nodejs,mysql,mongodb&theme=light&perline=9" alt="Development skills" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/AI%20Creator-1D4ED8?style=for-the-badge&logo=openai&logoColor=white" alt="AI Creator" />
+  <img src="assets/tech-stack.svg" alt="Tech stack — DevOps & Cloud: AWS, Docker, Kubernetes, Terraform, Linux, Git, Jenkins, GitHub Actions. Development: Python, Django, JavaScript, TypeScript, React, Next.js, Node.js, MySQL, MongoDB." width="100%" />
 </p>
 
 <p align="center">
