@@ -1,21 +1,22 @@
 <p align="center">
-  <img src="assets/banner-minimal.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
+  <img src="assets/banner-royal.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=F5C518&center=true&vCenter=true&width=820&lines=%3E+Building+scalable+cloud+infrastructure+%E2%98%81%EF%B8%8F;%3E+Automating+CI%2FCD+pipelines+%F0%9F%94%81;%3E+Kubernetes+%7C+Terraform+%7C+AWS+%E2%9A%A1;%3E+Creating+AI-powered+products+%26+stories+%F0%9F%A4%96;%3E+Code+builds+the+system.+AI+tells+the+story.+%E2%9C%A8" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=D4A017&center=true&vCenter=true&width=820&lines=%3E+Building+scalable+cloud+infrastructure+%E2%98%81%EF%B8%8F;%3E+Automating+CI%2FCD+pipelines+%F0%9F%94%81;%3E+Kubernetes+%7C+Terraform+%7C+AWS+%E2%9A%A1;%3E+Creating+AI-powered+products+%26+stories+%F0%9F%A4%96;%3E+Code+builds+the+system.+AI+tells+the+story.+%E2%9C%A8" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F5C518?style=for-the-badge&logo=vercel&logoColor=0A0A0B" alt="Portfolio" /></a>
+  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1sflNX_Pz4C7jNwLcNGU7aibESUmz3N5j/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-D4A017?style=for-the-badge" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/sabeshan-m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SABESHAN-M?tab=repositories"><img src="https://img.shields.io/badge/Projects-0A0A0B?style=for-the-badge&logo=github&logoColor=F5C518" alt="Projects" /></a>
-  <img src="https://komarev.com/ghpvc/?username=SABESHAN-M&label=PROFILE+VIEWS&color=F5C518&style=for-the-badge&labelColor=0A0A0B" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/SABESHAN-M?style=for-the-badge&logo=github&color=F5C518&labelColor=0A0A0B" alt="GitHub followers" />
+  <a href="https://github.com/SABESHAN-M?tab=repositories"><img src="https://img.shields.io/badge/Projects-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SABESHAN-M&label=PROFILE+VIEWS&color=D4A017&style=for-the-badge&labelColor=1E3A8A" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/SABESHAN-M?style=for-the-badge&logo=github&color=D4A017&labelColor=1E3A8A" alt="GitHub followers" />
 </p>
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## ⚡ About Me
@@ -61,15 +62,15 @@ sabeshan@cloud:~$ status
 ```
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,jenkins,githubactions&theme=dark&perline=8" alt="DevOps and cloud skills" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,git,jenkins,githubactions&theme=light&perline=8" alt="DevOps and cloud skills" />
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,nextjs,nodejs,mysql,mongodb&theme=dark&perline=9" alt="Development skills" />
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,nextjs,nodejs,mysql,mongodb&theme=light&perline=9" alt="Development skills" />
 </p>
 
 <p align="center">
@@ -77,28 +78,28 @@ sabeshan@cloud:~$ status
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/AI%20Creator-F5C518?style=for-the-badge&logo=openai&logoColor=0A0A0B" alt="AI Creator" />
+  <img src="https://img.shields.io/badge/AI%20Creator-1D4ED8?style=for-the-badge&logo=openai&logoColor=white" alt="AI Creator" />
 </p>
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## 🚀 Featured Projects
 
 <p align="center">
   <a href="https://github.com/SABESHAN-M/Packagemovers">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=Packagemovers&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518&icon_color=F5C518" alt="PackageMovers" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=Packagemovers&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="PackageMovers" />
   </a>
   <a href="https://github.com/SABESHAN-M/messageforever">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=messageforever&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518&icon_color=F5C518" alt="MessageForever" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=messageforever&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="MessageForever" />
   </a>
   <br />
   <a href="https://github.com/SABESHAN-M/cortexdesk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=cortexdesk&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518&icon_color=F5C518" alt="CortexDesk" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=cortexdesk&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="CortexDesk" />
   </a>
   <a href="https://github.com/SABESHAN-M/hire_your_driver">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=hire_your_driver&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518&icon_color=F5C518" alt="Hire Your Driver" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=hire_your_driver&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="Hire Your Driver" />
   </a>
 </p>
 
@@ -130,7 +131,7 @@ sabeshan@cloud:~$ status
 </p>
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## 🎬 AI Creator
@@ -140,7 +141,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 > ✨ Code builds the system. AI helps tell the story.
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 <!-- LATEST-PROJECTS:START -->
@@ -155,34 +156,34 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 <!-- LATEST-PROJECTS:END -->
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SABESHAN-M&show_icons=true&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518&icon_color=F5C518&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SABESHAN-M&layout=compact&theme=dark&bg_color=0A0A0B&border_color=F5C518&title_color=F5C518" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=SABESHAN-M&show_icons=true&theme=default&bg_color=FFFFFF&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SABESHAN-M&layout=compact&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8" alt="Top languages" />
   <br /><br />
-  <img src="https://streak-stats.demolab.com?user=SABESHAN-M&theme=dark&background=0A0A0B&ring=F5C518&fire=FF8A00&currStreakLabel=F5C518&border=F5C518" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=SABESHAN-M&theme=default&background=FFFFFF&ring=1D4ED8&fire=D4A017&currStreakLabel=1D4ED8&border=D4A017" alt="GitHub streak" />
   <br /><br />
   <img src="https://github-profile-trophy.vercel.app/?username=SABESHAN-M&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SABESHAN-M&bg_color=0A0A0B&color=F5C518&line=F5C518&point=FFFFFF&area=true&area_color=F5C518&hide_border=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SABESHAN-M&bg_color=FFFFFF&color=0F172A&line=1D4ED8&point=D4A017&area=true&area_color=1D4ED8&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F5C518?style=for-the-badge&logo=vercel&logoColor=0A0A0B" alt="Portfolio" /></a>
+  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sabeshan-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SABESHAN-M"><img src="https://img.shields.io/badge/GitHub-Follow-0A0A0B?style=for-the-badge&logo=github&logoColor=F5C518" alt="GitHub" /></a>
+  <a href="https://github.com/SABESHAN-M"><img src="https://img.shields.io/badge/GitHub-Follow-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
@@ -190,5 +191,5 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 </p>
 
 <p align="center">
-  <img src="assets/divider-minimal.svg" alt="" width="100%" />
+  <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
