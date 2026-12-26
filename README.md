@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
+  <img src="assets/banner-minimal.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## ⚡ About Me
@@ -61,7 +61,7 @@ sabeshan@cloud:~$ status
 ```
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## 🛠 Tech Stack
@@ -81,7 +81,7 @@ sabeshan@cloud:~$ status
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## 🚀 Featured Projects
@@ -130,7 +130,7 @@ sabeshan@cloud:~$ status
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## 🎬 AI Creator
@@ -140,7 +140,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 > ✨ Code builds the system. AI helps tell the story.
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 <!-- LATEST-PROJECTS:START -->
@@ -155,7 +155,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 <!-- LATEST-PROJECTS:END -->
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## 📊 GitHub Analytics
@@ -174,7 +174,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
 
 ## 🌐 Connect With Me
@@ -190,5 +190,5 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" alt="" width="100%" />
+  <img src="assets/divider-minimal.svg" alt="" width="100%" />
 </p>
