@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0D1117,35:0F2027,70:0B3B4D,100:00F5D4&text=SABESHAN%20M&fontSize=60&fontColor=00F5D4&animation=twinkling&fontAlignY=36&desc=DevOps%20%7C%20Cloud%20Engineer%20%7C%20Python%20Developer%20%7C%20AI%20Creator&descAlignY=60&descSize=18&descColor=FFFFFF&stroke=00F5D4&strokeWidth=2" alt="SABESHAN M" width="100%" />
+  <img src="assets/banner.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## ⚡ About Me
@@ -61,7 +61,7 @@ sabeshan@cloud:~$ status
 ```
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## 🛠 Tech Stack
@@ -81,7 +81,7 @@ sabeshan@cloud:~$ status
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## 🚀 Featured Projects
@@ -130,7 +130,7 @@ sabeshan@cloud:~$ status
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## 🎬 AI Creator
@@ -140,7 +140,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 > ✨ Code builds the system. AI helps tell the story.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 <!-- LATEST-PROJECTS:START -->
@@ -155,7 +155,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 <!-- LATEST-PROJECTS:END -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## 📊 GitHub Analytics
@@ -174,7 +174,7 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0D1117,50:00F5D4,100:0D1117" alt="" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
 
 ## 🌐 Connect With Me
@@ -190,5 +190,5 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00F5D4,35:0B3B4D,70:0F2027,100:0D1117&animation=twinkling" alt="Footer" width="100%" />
+  <img src="assets/divider.svg" alt="" width="100%" />
 </p>
