@@ -59,16 +59,6 @@ I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**. 
   <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
-## 🎬 AI Creator
-
-Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram — including the Christmas drama series ***Santa and His Presents: Gift Boxes***, with portrait episodes, English dialogue and original characters.
-
-> ✨ Code builds the system. AI helps tell the story.
-
-<p align="center">
-  <img src="assets/divider-royal.svg" alt="" width="100%" />
-</p>
-
 ## 🆕 Latest Projects
 
 <!-- LATEST-PROJECTS:START -->
