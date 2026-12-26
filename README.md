@@ -19,9 +19,13 @@
   <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
-## 👤 About Me
+<h2 align="center">👋 About Me</h2>
 
-I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**. I design AWS infrastructure, automate delivery pipelines, build Python services, and create AI-powered apps and stories.
+<p align="center">
+  <img src="assets/about-header.svg" alt="About Me" width="100%" />
+</p>
+
+I'm **Sabeshan M**, a **DevOps & Cloud Engineer** and **Python Developer** based in **Thoothukudi, India**. I design AWS infrastructure, automate CI/CD delivery pipelines, and build Python backend services — focused on scalable, production-grade systems that solve real-world problems. I'm open to new opportunities and collaboration.
 
 <p align="center">
   <img src="assets/about-bento.svg" alt="About Sabeshan M — DevOps & Cloud, Automation, Python Development and AI Creator" width="100%" />
