@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-royal.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
+  <img src="assets/banner-royal-v2.svg" alt="SABESHAN M — DevOps | Cloud Engineer | Python Developer | AI Creator" width="100%" />
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 I'm **Sabeshan M**, a **DevOps & Cloud Engineer** and **Python Developer** based in **Thoothukudi, India**. I design AWS infrastructure, automate CI/CD delivery pipelines, and build Python backend services — focused on scalable, production-grade systems that solve real-world problems. I'm open to new opportunities and collaboration.
 
 <p align="center">
-  <img src="assets/about-bento.svg" alt="About Sabeshan M — DevOps & Cloud, Automation, Python Development and AI Creator" width="100%" />
+  <img src="assets/about-bento-v2.svg" alt="About Sabeshan M — DevOps & Cloud, Automation, Python Development and AI Creator" width="100%" />
 </p>
 
 <p align="center">
