@@ -41,25 +41,32 @@ async function fetchLatestRepos() {
     .slice(0, MAX_PROJECTS);
 }
 
-function escapeMarkdown(text) {
-  return String(text).replace(/([\\`[\]|])/g, "\\$1");
+function escapeHtml(text) {
+  const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
+  return String(text).replace(/[&<>"]/g, (c) => map[c]);
+}
+
+function renderCell(repo) {
+  if (!repo) return '<td width="50%"></td>';
+  const description = repo.description ? `${escapeHtml(repo.description)}<br />` : "";
+  const meta = [
+    repo.language ? `<code>${escapeHtml(repo.language)}</code>` : "",
+    repo.pushed_at ? `Updated ${repo.pushed_at.slice(0, 10)}` : "",
+  ].filter(Boolean).join(" &nbsp;|&nbsp; ");
+  return `<td width="50%" valign="top">
+<a href="${repo.html_url}"><b>${escapeHtml(repo.name)}</b></a><br />
+${description}<sub>${meta}</sub>
+</td>`;
 }
 
 function renderLatestProjects(repos) {
   if (!repos.length) return "_No public projects yet._";
 
-  return repos
-    .map((repo) => {
-      const description = repo.description
-        ? ` — ${escapeMarkdown(repo.description)}`
-        : "";
-      const language = repo.language ? ` · \`${repo.language}\`` : "";
-      const updated = repo.pushed_at
-        ? ` · updated ${repo.pushed_at.slice(0, 10)}`
-        : "";
-      return `- **[${escapeMarkdown(repo.name)}](${repo.html_url})**${description}${language}${updated}`;
-    })
-    .join("\n");
+  const rows = [];
+  for (let i = 0; i < repos.length; i += 2) {
+    rows.push(`<tr>\n${renderCell(repos[i])}\n${renderCell(repos[i + 1])}\n</tr>`);
+  }
+  return `<table width="100%">\n${rows.join("\n")}\n</table>`;
 }
 
 async function main() {
@@ -67,7 +74,7 @@ async function main() {
   const block = [
     START,
     "",
-    "## 🆕 Latest Projects",
+    '<p align="center"><img src="assets/latest-projects-header.svg" alt="Latest Projects" width="100%" /></p>',
     "",
     renderLatestProjects(repos),
     "",
