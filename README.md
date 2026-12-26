@@ -127,6 +127,4 @@ I'm **Sabeshan M**, a **DevOps & Cloud Engineer** and **Python Developer** based
   <a href="https://github.com/SABESHAN-M"><img src="https://img.shields.io/badge/GitHub-%40SABESHAN--M-D4A017?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<p align="center">
-  <img src="assets/divider-royal.svg" alt="" width="100%" />
-</p>
+
