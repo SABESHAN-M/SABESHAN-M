@@ -91,8 +91,8 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram â
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SABESHAN-M&show_icons=true&theme=default&bg_color=FFFFFF&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8&text_color=334155&include_all_commits=true&count_private=true" alt="Sabeshan M's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SABESHAN-M&layout=compact&theme=default&bg_color=FFFFFF&text_color=334155&border_color=D4A017&title_color=1D4ED8" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=SABESHAN-M&show_icons=true&theme=default&bg_color=FFFFFF&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8&text_color=334155&include_all_commits=true&count_private=true" alt="Sabeshan M's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SABESHAN-M&layout=compact&theme=default&bg_color=FFFFFF&text_color=334155&border_color=D4A017&title_color=1D4ED8" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -100,11 +100,11 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram â
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SABESHAN-M&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
+  <img src="https://gitshine.com/trophy?username=SABESHAN-M&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SABESHAN-M&bg_color=FFFFFF&color=0F172A&line=1D4ED8&point=D4A017&area=true&area_color=1D4ED8&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://gitshine.com/graph?username=SABESHAN-M&bg_color=FFFFFF&color=0F172A&line=1D4ED8&point=D4A017&area=true&area_color=1D4ED8&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
 <p align="center">
