@@ -44,46 +44,15 @@ I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**. 
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/SABESHAN-M/Packagemovers">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=Packagemovers&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="PackageMovers" />
-  </a>
-  <a href="https://github.com/SABESHAN-M/messageforever">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=messageforever&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="MessageForever" />
-  </a>
-  <br />
-  <a href="https://github.com/SABESHAN-M/cortexdesk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=cortexdesk&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="CortexDesk" />
-  </a>
-  <a href="https://github.com/SABESHAN-M/hire_your_driver">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SABESHAN-M&repo=hire_your_driver&theme=default&bg_color=FFFFFF&text_color=475569&border_color=D4A017&title_color=1D4ED8&icon_color=1D4ED8" alt="Hire Your Driver" />
-  </a>
+  <img src="assets/featured-projects.svg" alt="Featured projects — PackageMovers, MessageForever, CortexDesk and Hire Your Driver" width="100%" />
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/SABESHAN-M/Packagemovers">PackageMovers</a></h3>
-      <p>Premium SaaS platform for house, office and emergency clearance management — client, admin and crew workflows, secure payments and real-time project tracking.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/SABESHAN-M/messageforever">MessageForever</a></h3>
-      <p>Modern WhatsApp-inspired messaging platform built with Next.js, React, MySQL, Twilio and WebRTC — real-time chat, status updates, groups and audio/video calling.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/SABESHAN-M/cortexdesk">CortexDesk</a></h3>
-      <p>AI application built with Python — part of my work exploring practical, AI-powered products.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/SABESHAN-M/hire_your_driver">Hire Your Driver</a></h3>
-      <p>Driver-hiring platform with a database-backed version for managing bookings and driver data.</p>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <a href="https://github.com/SABESHAN-M/Portfolio"><b>🌐 Portfolio</b></a> — a responsive personal portfolio showcasing my projects, certifications and technical skills.
+  <a href="https://github.com/SABESHAN-M/Packagemovers"><b>PackageMovers</b></a> ·
+  <a href="https://github.com/SABESHAN-M/messageforever"><b>MessageForever</b></a> ·
+  <a href="https://github.com/SABESHAN-M/cortexdesk"><b>CortexDesk</b></a> ·
+  <a href="https://github.com/SABESHAN-M/hire_your_driver"><b>Hire Your Driver</b></a> ·
+  <a href="https://github.com/SABESHAN-M/Portfolio"><b>Portfolio</b></a>
 </p>
 
 <p align="center">
@@ -134,16 +103,18 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
   <img src="assets/divider-royal.svg" alt="" width="100%" />
 </p>
 
-## 🌐 Connect With Me
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sabeshan-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SABESHAN-M"><img src="https://img.shields.io/badge/GitHub-Follow-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://sabeshan-portfolio.vercel.app/">
+    <img src="assets/connect-with-me.svg" alt="Let's connect — Sabeshan M, Thoothukudi, India. Portfolio, LinkedIn and GitHub." width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <sub>📍 Thoothukudi, India · Building scalable systems and AI-powered stories</sub>
+  <a href="https://sabeshan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sabeshan--portfolio.vercel.app-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sabeshan-m"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsabeshan--m-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/SABESHAN-M"><img src="https://img.shields.io/badge/GitHub-%40SABESHAN--M-D4A017?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
