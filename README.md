@@ -48,7 +48,7 @@ I'm **Sabeshan M**, a **DevOps & Cloud Engineer** and **Python Developer** based
 ## 🤖 AI Tools
 
 <p align="center">
-  <img src="assets/ai-tools.svg" alt="AI assistants and coding: Muse, Claude, ChatGPT. AI video and animation: AI Animated Video, YouTube Shorts, Instagram Reels. AI design and media: AI Image Generation, AI Voice / Audio." width="100%" />
+  <img src="assets/ai-tools-v2.svg" alt="AI assistants and coding: Muse, Claude, ChatGPT, Antigravity. Video and animation: AI animated video (Santa and His Presents: Gift Boxes), YouTube Shorts, Instagram Reels. Design and media: AI image generation, AI voice and audio." width="100%" />
 </p>
 
 <p align="center">
