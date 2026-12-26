@@ -23,43 +23,9 @@
 
 I'm **Sabeshan M**, a developer and AI creator based in **Thoothukudi, India**, passionate about building scalable, performant web and mobile applications that solve real-world problems.
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☁️ DevOps & Cloud</h3>
-      <p>AWS infrastructure, secure VPC design, containers and Kubernetes — production-grade systems that scale.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔁 Automation</h3>
-      <p>CI/CD pipelines with GitHub Actions and Jenkins, infrastructure as code with Terraform.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐍 Python Development</h3>
-      <p>Automation and data analytics with Pandas, NumPy and Matplotlib.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Creator</h3>
-      <p>AI applications and AI-animated stories — including <i>Santa and His Presents: Gift Boxes</i>.</p>
-    </td>
-  </tr>
-</table>
-
-```bash
-sabeshan@cloud:~$ whoami
-> DevOps & Cloud Engineer | Python Developer | AI Creator
-
-sabeshan@cloud:~$ cat focus.txt
-> Cloud-native systems   | AWS, VPC, IAM
-> Containers & K8s       | Docker, Kubernetes
-> Infrastructure as Code | Terraform
-> CI/CD automation       | GitHub Actions, Jenkins
-> AI products & stories  | AI apps, animated series
-
-sabeshan@cloud:~$ status
-> [OK] building scalable, production-grade systems_
-```
+<p align="center">
+  <img src="assets/about-bento.svg" alt="What I do — DevOps and Cloud, Automation, Python Development, AI Creator" width="100%" />
+</p>
 
 <p align="center">
   <img src="assets/divider-royal.svg" alt="" width="100%" />
