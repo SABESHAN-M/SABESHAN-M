@@ -91,6 +91,19 @@ Beyond code, I create **AI-animated stories** for YouTube Shorts and Instagram �
 
 ---
 
+<!-- LATEST-PROJECTS:START -->
+
+## 🆕 Latest Projects
+
+- **[Portfolio](https://github.com/SABESHAN-M/Portfolio)** — A responsive personal portfolio showcasing my web development projects, certifications, and technical skills built with HTML, CSS, and JavaScript. · `JavaScript` · updated 2026-12-17
+- **[floating_animation](https://github.com/SABESHAN-M/floating_animation)** · `TypeScript` · updated 2026-11-26
+- **[cortexdesk](https://github.com/SABESHAN-M/cortexdesk)** — AI application · `Python` · updated 2026-10-30
+- **[hire_your_driver](https://github.com/SABESHAN-M/hire_your_driver)** · `JavaScript` · updated 2026-10-01
+
+<!-- LATEST-PROJECTS:END -->
+
+---
+
 ## 📊 GitHub Analytics
 
 <p align="center">
