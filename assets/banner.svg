@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="SABESHAN M — DevOps, Cloud Engineer, Python Developer, AI Creator">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="45%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#160B2E"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4">
+        <animate attributeName="stop-color" values="#00F5D4;#7C3AED;#EC4899;#00F5D4" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#7C3AED">
+        <animate attributeName="stop-color" values="#7C3AED;#EC4899;#00F5D4;#7C3AED" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#EC4899">
+        <animate attributeName="stop-color" values="#EC4899;#00F5D4;#7C3AED;#EC4899" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#00F5D4" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 84px; font-weight: 800; letter-spacing: 6px; }
+      .subtitle { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 25px; font-weight: 600; letter-spacing: 2px; fill: #E6EDF3; }
+      .tag { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 19px; fill: #9FB3C8; letter-spacing: 3px; }
+      .chip { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 18px; font-weight: 700; fill: #E6EDF3; }
+      @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+      @keyframes floatY2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(14px); } }
+      @keyframes twinkle { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+      @keyframes rise { 0% { transform: translateY(26px); opacity: 0; } 100% { transform: translateY(0); opacity: 1; } }
+      @keyframes dashmove { to { stroke-dashoffset: -240; } }
+      .orb1 { animation: floatY 7s ease-in-out infinite; }
+      .orb2 { animation: floatY2 9s ease-in-out infinite; }
+      .orb3 { animation: floatY 11s ease-in-out infinite; }
+      .star { animation: twinkle 2.6s ease-in-out infinite; }
+      .star2 { animation: twinkle 3.4s ease-in-out infinite; animation-delay: .8s; }
+      .star3 { animation: twinkle 4.2s ease-in-out infinite; animation-delay: 1.5s; }
+      .rise1 { animation: rise 1s ease-out both; }
+      .rise2 { animation: rise 1s ease-out .25s both; }
+      .rise3 { animation: rise 1s ease-out .5s both; }
+      .wave { stroke-dasharray: 14 10; animation: dashmove 6s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+
+  <g class="orb1"><circle cx="150" cy="80" r="170" fill="url(#glowCyan)"/></g>
+  <g class="orb2"><circle cx="1060" cy="300" r="200" fill="url(#glowViolet)"/></g>
+  <g class="orb3"><circle cx="1020" cy="60" r="140" fill="url(#glowPink)"/></g>
+
+  <g fill="#FFFFFF">
+    <circle class="star" cx="110" cy="60" r="3"/>
+    <circle class="star2" cx="240" cy="300" r="2.5"/>
+    <circle class="star3" cx="420" cy="52" r="2"/>
+    <circle class="star2" cx="820" cy="44" r="3"/>
+    <circle class="star" cx="960" cy="310" r="2.5"/>
+    <circle class="star3" cx="1110" cy="150" r="2"/>
+    <circle class="star" cx="70" cy="230" r="2"/>
+    <circle class="star2" cx="700" cy="318" r="2"/>
+  </g>
+
+  <path class="wave" d="M-20 322 C 180 282, 320 352, 540 318 S 940 282, 1220 326" fill="none" stroke="url(#neon)" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+  <path class="wave" d="M-20 44 C 220 84, 420 8, 660 42 S 1020 82, 1220 36" fill="none" stroke="url(#neon)" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <g text-anchor="middle">
+    <text class="tag rise1" x="600" y="86">&lt; HELLO WORLD, I AM /&gt;</text>
+    <text class="title rise2" x="600" y="176" fill="url(#neon)" filter="url(#soft)">SABESHAN M</text>
+    <text class="subtitle rise3" x="600" y="228">DevOps | Cloud Engineer | Python Developer | AI Creator</text>
+  </g>
+
+  <g class="rise3">
+    <g>
+      <rect x="330" y="262" width="150" height="40" rx="20" fill="#0D1117" fill-opacity="0.72" stroke="#00F5D4" stroke-opacity="0.8"/>
+      <text class="chip" x="405" y="288" text-anchor="middle">AWS</text>
+    </g>
+    <g>
+      <rect x="496" y="262" width="208" height="40" rx="20" fill="#0D1117" fill-opacity="0.72" stroke="#7C3AED" stroke-opacity="0.9"/>
+      <text class="chip" x="600" y="288" text-anchor="middle">KUBERNETES</text>
+    </g>
+    <g>
+      <rect x="720" y="262" width="150" height="40" rx="20" fill="#0D1117" fill-opacity="0.72" stroke="#EC4899" stroke-opacity="0.85"/>
+      <text class="chip" x="795" y="288" text-anchor="middle">AI</text>
+    </g>
+  </g>
+
+  <rect x="3" y="3" width="1194" height="354" rx="26" fill="none" stroke="url(#neon)" stroke-width="3"/>
+</svg>
