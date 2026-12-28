@@ -81,12 +81,12 @@ I'm **Sabeshan M**, a **DevOps & Cloud Engineer** and **Python Developer** based
 
 <table width="100%">
 <tr>
-<td width="50%"><a href="https://github.com/SABESHAN-M/Portfolio"><img src="assets/latest-1.svg" alt="Portfolio, A responsive personal portfolio showcasing my web development projects, certifications, and technical skills built with HTML, CSS, and JavaScript., JavaScript" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/SABESHAN-M/floating_animation"><img src="assets/latest-2.svg" alt="floating_animation, TypeScript" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SABESHAN-M/muse-assistant"><img src="assets/latest-1.svg" alt="muse-assistant, Muse — a Jarvis-style AI desktop assistant for Windows, controlled by Tamil + English voice commands." width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SABESHAN-M/Portfolio"><img src="assets/latest-2.svg" alt="Portfolio, A responsive personal portfolio showcasing my web development projects, certifications, and technical skills built with HTML, CSS, and JavaScript., JavaScript" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/SABESHAN-M/cortexdesk"><img src="assets/latest-3.svg" alt="cortexdesk, AI application, Python" width="100%" /></a></td>
-<td width="50%"><a href="https://github.com/SABESHAN-M/hire_your_driver"><img src="assets/latest-4.svg" alt="hire_your_driver, JavaScript" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SABESHAN-M/floating_animation"><img src="assets/latest-3.svg" alt="floating_animation, TypeScript" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/SABESHAN-M/cortexdesk"><img src="assets/latest-4.svg" alt="cortexdesk, AI application, Python" width="100%" /></a></td>
 </tr>
 </table>
 

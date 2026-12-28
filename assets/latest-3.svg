@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" role="img" aria-label="cortexdesk">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" role="img" aria-label="floating_animation">
 <style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
 <rect x="2" y="2" width="576" height="216" rx="20" fill="#FFFFFF" stroke="#D4A017" stroke-width="3"/>
 <rect x="28" y="24" width="56" height="56" rx="14" fill="#1E3A8A"/>
 <g transform="translate(28,24)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 38c2-16 10-26 26-28-2 16-12 24-26 28zM20 38l-8-8 8-6M20 38l8 8 6-8M14 40l-4 8 8-4"/><circle cx="34" cy="22" r="3"/></g>
-<text x="102" y="62" font-size="28" font-weight="700" fill="#1D4ED8">cortexdesk</text>
-<text x="28" y="122" font-size="19" fill="#475569">AI application</text>
-<rect x="28" y="170" width="90" height="30" rx="15" fill="#EFF4FF" stroke="#D4A017"/>
-<text x="73" y="191" font-size="16" font-weight="600" fill="#1D4ED8" text-anchor="middle">Python</text>
-<text x="552" y="191" font-size="16" fill="#475569" text-anchor="end">Updated 2026-10-30</text>
+<text x="102" y="62" font-size="28" font-weight="700" fill="#1D4ED8">floating_animation</text>
+<text x="28" y="122" font-size="19" fill="#475569">No description yet.</text>
+<rect x="28" y="170" width="124" height="30" rx="15" fill="#EFF4FF" stroke="#D4A017"/>
+<text x="90" y="191" font-size="16" font-weight="600" fill="#1D4ED8" text-anchor="middle">TypeScript</text>
+<text x="552" y="191" font-size="16" fill="#475569" text-anchor="end">Updated 2026-11-26</text>
 </svg>
